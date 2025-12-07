@@ -1,0 +1,125 @@
+/* BASIC RESET */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #434343;
+  color: #e0e6f0;
+  line-height: 1.5;
+}
+
+/* HEADER BAR */
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: #737374;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-weight: 900;
+  background: #8a8a8a;
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+
+.nav a {
+  margin-left: 16px;
+  color: #9aa3b2;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* HERO SECTION */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: url('https://images.unsplash.com/photo-1558980664-10e7176f4d3e?q=80&w=1400')
+    center/cover no-repeat;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  color: #b8c2d2;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 18px;
+  background: #7c3aed;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* FEATURES SECTION */
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  padding: 30px;
+}
+
+.card {
+  background:#737374;
+  padding: 18px;
+  border-radius: 10px;
+}
+
+/* GAMES */
+.games {
+  padding: 30px;
+}
+
+.game {
+  display: flex;
+  background: #141c25;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 14px;
+}
+
+.thumb {
+  width: 120px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-right: 12px;
+}
+
+/* CONTACT */
+.contact {
+  padding: 30px;
+  background: #0f172a;
+}
+
+.contact form {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.contact input {
+  padding: 10px;
+  flex: 1;
+  border-radius: 6px;
+  border: none;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 20px;
+  color: #8892a0;
+}
